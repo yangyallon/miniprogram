@@ -1,0 +1,126 @@
+<!--index.wxml-->
+<view class="mobile-sign-in">
+
+  
+
+  
+
+  
+  <!-- 背景图片 -->
+  <image class="background-3" src="../../assets/background-30.svg" mode="aspectFill"></image>
+  <image class="weather-app" src="../../assets/weather-app0.svg" mode="aspectFill"></image>
+  <image class="_1" src="../../assets/_10.png" mode="aspectFill"></image>
+  <image class="rectangle-41" src="../../assets/rectangle-410.svg" mode="aspectFill"></image>
+  
+
+  
+  <!-- 注册链接 -->
+  <view class="not-a-member-yet-sign-up" wx:if="{{!showRegisterForm}}">
+    <text class="not-a-member-yet-sign-up-span0">Not a member yet? </text>
+    <text class="not-a-member-yet-sign-up-span1" bindtap="showRegister">Sign up</text>
+    <text class="not-a-member-yet-sign-up-span2"> here</text>
+  </view>
+  
+  <!-- 装饰图片 -->
+  <image class="_2" src="../../assets/_20.png" mode="aspectFill"></image>
+  <image class="div" src="../../assets/div0.png" mode="aspectFill"></image>
+  <image class="div2" src="../../assets/div1.png" mode="aspectFill"></image>
+  
+
+  
+  <!-- 登录表单 -->
+  <view class="login-form" wx:if="{{!showRegisterForm}}">
+    <text class="username">Username</text>
+    <input 
+      type="text" 
+      class="input-field username-input" 
+      placeholder="Enter your username" 
+      model:value="{{loginForm.username}}"
+      bindfocus="onInputFocus"
+      data-field="username"
+    />
+    
+    <text class="password">Password</text>
+    <input 
+      type="password" 
+      class="input-field password-input" 
+      placeholder="Enter your password" 
+      model:value="{{loginForm.password}}"
+      bindfocus="onInputFocus"
+      data-field="password"
+    />
+    
+    <view class="forgot-password-container">
+      <text class="forgot-password" bindtap="handleForgotPassword">Forgot password?</text>
+    </view>
+    
+    <view class="button-small-secondary-initial" bindtap="handleLogin">
+      <view class="rectangle-12"></view>
+      <button class="publish" disabled="{{isLoading}}">
+        {{isLoading ? '登录中...' : 'Login'}}
+      </button>
+    </view>
+    
+    <!-- 微信登录按钮 -->
+    <view class="wechat-login-button" bindtap="handleWeChatLogin">
+      <view class="wechat-button-bg"></view>
+      <text class="wechat-login-text">Sign in with WeChat</text>
+      <text class="wechat-icon">💬</text>
+    </view>
+  </view>
+
+  <!-- 注册表单 -->
+  <view class="login-form" wx:if="{{showRegisterForm}}">
+    <text class="username">Username</text>
+    <input 
+      type="text" 
+      class="input-field username-input" 
+      placeholder="Enter your username" 
+      model:value="{{registerForm.username}}"
+      bindfocus="onInputFocus"
+      data-field="username"
+      data-form="register"
+    />
+    
+    <text class="password">Email</text>
+    <input 
+      type="email" 
+      class="input-field password-input" 
+      placeholder="Enter your email" 
+      model:value="{{registerForm.email}}"
+      bindfocus="onInputFocus"
+      data-field="email"
+      data-form="register"
+    />
+    
+    <text class="password" style="top: 662px;">Password</text>
+    <input 
+      type="password" 
+      class="input-field password-input" 
+      placeholder="Enter your password" 
+      model:value="{{registerForm.password}}"
+      bindfocus="onInputFocus"
+      data-field="password"
+      data-form="register"
+      style="top: 690px;"
+    />
+    
+    <view class="button-small-secondary-initial" bindtap="handleRegister" style="top: 735px;">
+      <view class="rectangle-12"></view>
+      <button class="publish" disabled="{{isLoading}}">
+        {{isLoading ? '注册中...' : 'Register'}}
+      </button>
+    </view>
+
+    <view class="not-a-member-yet-sign-up" style="top: 780px;">
+      <text class="not-a-member-yet-sign-up-span0">Already have an account? </text>
+      <text class="not-a-member-yet-sign-up-span1" bindtap="showLogin">Sign in</text>
+      <text class="not-a-member-yet-sign-up-span2"> here</text>
+    </view>
+  </view>
+
+  <!-- 消息提示 -->
+  <view wx:if="{{message}}" class="message {{messageType}}">
+    {{message}}
+  </view>
+</view> 

@@ -1,0 +1,37 @@
+/**app.wxss**/
+/* 全局样式重置 */
+page {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  border: none;
+  text-decoration: none;
+  background: none;
+  -webkit-font-smoothing: antialiased;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  line-height: 1.6;
+  color: #333;
+}
+
+/* 全局链接样式 */
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* 全局按钮样式 */
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+button:focus {
+  outline: none;
+}
+
+/* 全局输入框样式 */
+input:focus {
+  outline: none;
+} 

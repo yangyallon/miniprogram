@@ -1,0 +1,466 @@
+/* index.wxss */
+.mobile-sign-in {
+  width: 100%;
+  height: 100vh;
+  position: relative;
+  background: #ffffff;
+  overflow: hidden;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+/* 背景图片样式 */
+.rectangle-41 {
+  width: 210rpx;
+  height: 248rpx;
+  position: absolute;
+  left: 2998rpx;
+  top: 2468rpx;
+  overflow: visible;
+  z-index: 1;
+}
+
+.background-3 {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  overflow: visible;
+  z-index: 1;
+}
+
+/* 主背景图片 */
+._1 {
+  width: 100%;
+  height: 900rpx;
+  position: absolute;
+  left: 0rpx;
+  top: 0rpx;
+  object-fit: cover;
+  object-position: center;
+  z-index: 1;
+  background-color: #ffffff;
+  -webkit-transform: translateZ(0);
+  transform: translateZ(0);
+  image-rendering: -webkit-optimize-contrast;
+  image-rendering: crisp-edges;
+}
+
+/* 白色背景区域 */
+.weather-app {
+  width: 100%;
+  height: 100vh;
+  position: absolute;
+  left: 0rpx;
+  top: 900rpx;
+  background-color: #ffffff;
+  z-index: 1;
+  min-height: calc(100vh - 900rpx);
+}
+
+/* 装饰图片 */
+._2 {
+  border-radius: 20rpx;
+  width: 356rpx;
+  height: 356rpx;
+  position: absolute;
+  left: 100rpx;
+  top: 420rpx;
+  object-fit: cover;
+  aspect-ratio: 1;
+  z-index: 2;
+}
+
+.div {
+  border-radius: 20rpx;
+  width: 258rpx;
+  height: 208rpx;
+  position: absolute;
+  left: 420rpx;
+  top: 478rpx;
+  transform-origin: 0 0;
+  transform: rotate(20deg) scale(1, 1);
+  object-fit: cover;
+  aspect-ratio: 1;
+  z-index: 2;
+}
+
+.div2 {
+  border-radius: 20rpx;
+  width: 146rpx;
+  height: 146rpx;
+  position: absolute;
+  left: 398rpx;
+  top: 830rpx;
+  object-fit: cover;
+  aspect-ratio: 1;
+  z-index: 2;
+}
+
+/* 标题文字 */
+.join-in-to {
+  color: #000000;
+  text-align: center;
+  font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 48rpx;
+  font-weight: 600;
+  position: absolute;
+  left: 182rpx;
+  top: 865rpx;
+  z-index: 3;
+  letter-spacing: 1rpx;
+}
+
+/* 表单样式 */
+.login-form {
+  position: relative;
+  z-index: 10;
+}
+
+.username {
+  color: #000000;
+  text-align: left;
+  font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 32rpx;
+  font-weight: 600;
+  position: absolute;
+  left: 90rpx;
+  top: 964rpx;
+  width: 570rpx;
+  height: 38rpx;
+  z-index: 10;
+}
+
+.password {
+  color: #000000;
+  text-align: left;
+  font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 32rpx;
+  font-weight: 600;
+  position: absolute;
+  left: 90rpx;
+  top: 1120rpx;
+  width: 570rpx;
+  height: 38rpx;
+  z-index: 10;
+}
+
+.input-field {
+  position: absolute;
+  width: 570rpx;
+  height: 72rpx;
+  padding: 16rpx 32rpx;
+  border-radius: 20rpx;
+  border: 4rpx solid #666;
+  font-size: 32rpx;
+  font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  background: #fff;
+  color: #000;
+  z-index: 20;
+  box-sizing: border-box;
+}
+
+.username-input {
+  left: 90rpx;
+  top: 1012rpx;
+}
+
+.password-input {
+  left: 90rpx;
+  top: 1168rpx;
+}
+
+.forgot-password-container {
+  position: absolute;
+  left: 430rpx;
+  top: 1244rpx;
+  z-index: 10;
+}
+
+.forgot-password {
+  color: #de27a1;
+  text-align: center;
+  font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 26rpx;
+  font-weight: 500;
+  text-decoration: underline;
+}
+
+/* 登录按钮样式 */
+.button-small-secondary-initial {
+  width: 570rpx;
+  height: 72rpx;
+  position: absolute;
+  left: 90rpx;
+  top: 1314rpx;
+  z-index: 10;
+  overflow: hidden;
+}
+
+.rectangle-12 {
+  background: #de27a1;
+  border-radius: 20rpx;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
+.publish {
+  color: #ffffff;
+  text-align: center;
+  font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 28rpx;
+  font-weight: 700;
+  position: absolute;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  top: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  background: none;
+  color: inherit;
+  font: inherit;
+  border: none;
+  padding: 0;
+  margin: 0;
+  line-height: 1;
+}
+
+.publish[disabled] {
+  opacity: 0.6;
+}
+
+/* 微信登录按钮样式 */
+.wechat-login-button {
+  width: 570rpx;
+  height: 72rpx;
+  position: absolute;
+  left: 90rpx;
+  top: 1440rpx;
+  z-index: 10;
+  overflow: hidden;
+}
+
+.wechat-button-bg {
+  background: #07c160;
+  border-radius: 20rpx;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  left: 0;
+  top: 0;
+  border: none;
+  box-shadow: 0 4rpx 8rpx rgba(0, 0, 0, 0.1);
+}
+
+.wechat-login-text {
+  color: #ffffff;
+  text-align: center;
+  font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 28rpx;
+  font-weight: 700;
+  position: absolute;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  top: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  background: none;
+  color: inherit;
+  font: inherit;
+  border: none;
+  padding: 0;
+  margin: 0;
+  line-height: 1;
+}
+
+.wechat-icon {
+  font-size: 36rpx;
+  position: absolute;
+  left: 32rpx;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+
+
+/* 注册链接样式 */
+.not-a-member-yet-sign-up {
+  color: #000000;
+  text-align: center;
+  font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 26rpx;
+  font-weight: 500;
+  position: absolute;
+  left: 182rpx;
+  top: 1540rpx;
+  z-index: 10;
+}
+
+.not-a-member-yet-sign-up-span0 {
+  color: #000000;
+  font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-weight: 500;
+}
+
+.not-a-member-yet-sign-up-span1 {
+  color: #de27a1;
+  font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.not-a-member-yet-sign-up-span2 {
+  color: #de27a1;
+  font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+
+
+/* 注册表单专用样式 */
+.register-password {
+  top: 1324rpx;
+}
+
+.register-button {
+  top: 1470rpx;
+}
+
+.register-link {
+  top: 1560rpx;
+}
+
+/* 消息提示样式 */
+.message {
+  position: fixed;
+  top: 40rpx;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 24rpx 48rpx;
+  border-radius: 16rpx;
+  font-size: 28rpx;
+  font-weight: 500;
+  z-index: 10000;
+  max-width: 600rpx;
+  text-align: center;
+  box-shadow: 0 8rpx 24rpx rgba(0, 0, 0, 0.15);
+  font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+.message.success {
+  background-color: #4caf50;
+  color: white;
+}
+
+.message.error {
+  background-color: #f44336;
+  color: white;
+}
+
+.message.info {
+  background-color: #2196f3;
+  color: white;
+}
+
+/* 兼容性样式 */
+page {
+  height: 100%;
+  background-color: #ffffff;
+}
+
+/* 手机屏幕优化 */
+@media screen and (max-width: 750rpx) {
+  /* 输入框焦点状态 */
+  .input-field:focus {
+    border-color: #de27a1;
+    box-shadow: 0 0 0 4rpx rgba(222, 39, 161, 0.2);
+  }
+  
+  /* 占位符颜色 */
+  .input-field::placeholder {
+    color: #999;
+    font-weight: 400;
+  }
+  
+  /* 图片优化 */
+  ._1 {
+    background-color: #ffffff;
+    image-rendering: -webkit-optimize-contrast;
+    image-rendering: crisp-edges;
+    -webkit-backface-visibility: hidden;
+    backface-visibility: hidden;
+  }
+  
+  /* 确保图片正确显示 */
+  image {
+    -webkit-transform: translateZ(0);
+    transform: translateZ(0);
+    image-rendering: -webkit-optimize-contrast;
+    image-rendering: crisp-edges;
+  }
+  
+  /* 增强文字对比度 */
+  .username, .password, .join-in-to {
+    color: #000;
+    text-shadow: 0 0 1rpx rgba(255, 255, 255, 0.8);
+  }
+}
+
+/* 适配不同屏幕高度 */
+@media screen and (max-height: 1334rpx) {
+  ._1 {
+    height: 800rpx;
+  }
+  
+  .weather-app {
+    top: 800rpx;
+  }
+  
+  .username {
+    top: 864rpx;
+  }
+  
+  .username-input {
+    top: 912rpx;
+  }
+  
+  .password {
+    top: 1020rpx;
+  }
+  
+  .password-input {
+    top: 1068rpx;
+  }
+  
+  .button-small-secondary-initial {
+    top: 1214rpx;
+  }
+  
+  .button {
+    top: 1340rpx;
+  }
+  
+  .not-a-member-yet-sign-up {
+    top: 1460rpx;
+  }
+}
+
+/* 图片加载优化 */
+._1, .background-3, .weather-app, .rectangle-41 {
+  will-change: transform;
+  backface-visibility: hidden;
+  -webkit-transform: translateZ(0);
+  transform: translateZ(0);
+}
+
